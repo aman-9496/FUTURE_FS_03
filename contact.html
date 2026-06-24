@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!-- Sunrise Cafe — Contact Page | Digital Growth Website Internship Project -->
+<html lang="en">  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Sunrise Cafe for bookings and inquiries. Find our phone, email, business hours, and location."
+    />
+    <title>Sunrise Cafe | Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="logo" href="index.html">Sunrise <span>Cafe</span></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-main">
+      <section class="page-hero">
+        <div class="container fade-in">
+          <p class="eyebrow">Contact Us</p>
+          <h1>Let's connect with Sunrise Cafe.</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-panel fade-in">
+            <h2>Send an Inquiry</h2>
+            <form id="contact-form" novalidate>
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" required />
+
+              <label for="email">Email Address</label>
+              <input id="email" name="email" type="email" required />
+
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <p id="form-message" class="form-message" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <aside class="contact-panel fade-in delay-1">
+            <h2>Contact Details</h2>
+            <ul class="contact-list">
+              <li class="contact-chip">
+                <span class="contact-chip-icon" aria-hidden="true">&#128222;</span>
+                <span><strong>Phone:</strong> <a href="tel:+15552349876">+1 (555) 234-9876</a></span>
+              </li>
+              <li class="contact-chip">
+                <span class="contact-chip-icon" aria-hidden="true">&#9993;</span>
+                <span><strong>Email:</strong> <a href="mailto:hello@sunrisecafe.com">hello@sunrisecafe.com</a></span>
+              </li>
+              <li class="contact-chip">
+                <span class="contact-chip-icon" aria-hidden="true">&#128205;</span>
+                <span><strong>Address:</strong> 123 Market Street, Downtown</span>
+              </li>
+            </ul>
+
+            <h3>Business Hours</h3>
+            <ul class="hours-list">
+              <li><span>Mon - Fri</span><span>7:00 AM - 8:00 PM</span></li>
+              <li><span>Saturday</span><span>8:00 AM - 9:00 PM</span></li>
+              <li><span>Sunday</span><span>8:00 AM - 6:00 PM</span></li>
+            </ul>
+            <p class="open-now" id="open-now" aria-live="polite"></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <h2>Find Us on Google Maps</h2>
+          <div class="map-wrapper fade-in">
+            <iframe
+              title="Sunrise Cafe location map"
+              src="https://www.google.com/maps?q=Times+Square,+New+York&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Sunrise Cafe. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" hidden>
+      &#8593;
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

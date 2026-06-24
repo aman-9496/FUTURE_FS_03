@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!-- Sunrise Cafe — Gallery Page | Digital Growth Website Internship Project -->
+<html lang="en">  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Browse the Sunrise Cafe gallery featuring our beverages, interiors, and customer experience."
+    />
+    <title>Sunrise Cafe | Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="logo" href="index.html">Sunrise <span>Cafe</span></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a class="active" href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-main">
+      <section class="page-hero">
+        <div class="container fade-in">
+          <p class="eyebrow">Gallery</p>
+          <h1>A visual journey through Sunrise Cafe.</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="gallery-grid">
+            <figure class="gallery-item fade-in" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Crafted with care">
+                <img
+                  src="images/gallery-latte-art.jpg"
+                  alt="Barista pouring latte art"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Crafted with care</figcaption>
+            </figure>
+            <figure class="gallery-item fade-in delay-1" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Fresh breakfast menu">
+                <img
+                  src="images/gallery-breakfast.jpg"
+                  alt="Assorted breakfast dishes"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Fresh breakfast menu</figcaption>
+            </figure>
+            <figure class="gallery-item fade-in delay-2" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Modern cozy interior">
+                <img
+                  src="images/gallery-interior.jpg"
+                  alt="Modern cafe interior"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Modern cozy interior</figcaption>
+            </figure>
+            <figure class="gallery-item fade-in" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Perfect pairings">
+                <img
+                  src="images/gallery-dessert-coffee.jpg"
+                  alt="Dessert and coffee on table"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Perfect pairings</figcaption>
+            </figure>
+            <figure class="gallery-item fade-in delay-1" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Moments that matter">
+                <img
+                  src="images/gallery-customer.jpg"
+                  alt="Customer enjoying coffee"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Moments that matter</figcaption>
+            </figure>
+            <figure class="gallery-item fade-in delay-2" data-lightbox>
+              <button class="gallery-trigger" type="button" aria-label="View larger image: Warm hospitality">
+                <img
+                  src="images/gallery-counter.jpg"
+                  alt="Cafe service counter"
+                  loading="lazy"
+                />
+                <span class="gallery-zoom" aria-hidden="true">&#128269;</span>
+              </button>
+              <figcaption>Warm hospitality</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band">
+        <div class="container cta-content fade-in">
+          <h2>See it for yourself.</h2>
+          <p>Visit Sunrise Cafe and experience the atmosphere in person.</p>
+          <a class="btn btn-primary" href="contact.html">Plan Your Visit</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Sunrise Cafe. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+      <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img class="lightbox-image" src="" alt="" />
+      <p class="lightbox-caption"></p>
+    </div>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" hidden>
+      &#8593;
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

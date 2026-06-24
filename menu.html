@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<!-- Sunrise Cafe — Menu Page | Digital Growth Website Internship Project -->
+<html lang="en">  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore Sunrise Cafe's coffee, tea, breakfast, and dessert menu with prices."
+    />
+    <title>Sunrise Cafe | Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a class="logo" href="index.html">Sunrise <span>Cafe</span></a>
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="menu.html">Menu</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-main">
+      <section class="page-hero">
+        <div class="container fade-in">
+          <p class="eyebrow">Our Menu</p>
+          <h1>Freshly made, beautifully served.</h1>
+        </div>
+      </section>
+
+      <section class="section menu-sections-wrap">
+        <div class="container">
+          <nav class="menu-tabs fade-in" aria-label="Menu categories">
+            <button class="menu-tab is-active" type="button" data-target="coffee">Coffee</button>
+            <button class="menu-tab" type="button" data-target="tea">Tea</button>
+            <button class="menu-tab" type="button" data-target="desserts">Desserts</button>
+            <button class="menu-tab" type="button" data-target="breakfast">Breakfast</button>
+          </nav>
+
+          <div class="menu-panel is-active fade-in" id="coffee">
+            <div class="section-heading">
+              <h2>Coffee Menu</h2>
+            </div>
+            <div class="price-grid">
+            <article class="price-card fade-in">
+              <h3>Espresso</h3>
+              <p>Strong and aromatic single shot.</p>
+              <span>$2.50</span>
+            </article>
+            <article class="price-card fade-in delay-1">
+              <h3>Cappuccino</h3>
+              <p>Espresso with steamed milk foam.</p>
+              <span>$4.20</span>
+            </article>
+            <article class="price-card fade-in delay-2">
+              <h3>Sunrise Latte</h3>
+              <p>House blend with caramel flavor.</p>
+              <span>$4.80</span>
+            </article>
+          </div>
+          </div>
+
+          <div class="menu-panel fade-in" id="tea">
+            <div class="section-heading">
+              <h2>Tea Menu</h2>
+            </div>
+            <div class="price-grid">
+            <article class="price-card fade-in">
+              <h3>Green Tea</h3>
+              <p>Light, calming, and antioxidant rich.</p>
+              <span>$3.00</span>
+            </article>
+            <article class="price-card fade-in delay-1">
+              <h3>Earl Grey</h3>
+              <p>Classic black tea with bergamot.</p>
+              <span>$3.40</span>
+            </article>
+            <article class="price-card fade-in delay-2">
+              <h3>Chamomile</h3>
+              <p>Floral and soothing herbal infusion.</p>
+              <span>$3.20</span>
+            </article>
+          </div>
+          </div>
+
+          <div class="menu-panel fade-in" id="desserts">
+            <div class="section-heading">
+              <h2>Desserts</h2>
+            </div>
+            <div class="price-grid">
+            <article class="price-card fade-in">
+              <h3>Chocolate Velvet Cake</h3>
+              <p>Rich layered cake with ganache.</p>
+              <span>$5.50</span>
+            </article>
+            <article class="price-card fade-in delay-1">
+              <h3>Blueberry Cheesecake</h3>
+              <p>Creamy texture with berry topping.</p>
+              <span>$5.80</span>
+            </article>
+            <article class="price-card fade-in delay-2">
+              <h3>Butter Croissant</h3>
+              <p>Flaky, golden, and freshly baked.</p>
+              <span>$3.10</span>
+            </article>
+          </div>
+          </div>
+
+          <div class="menu-panel fade-in" id="breakfast">
+            <div class="section-heading">
+              <h2>Breakfast Items</h2>
+            </div>
+            <div class="price-grid">
+            <article class="price-card fade-in">
+              <h3>Avocado Toast</h3>
+              <p>Multigrain bread, avocado, and egg.</p>
+              <span>$6.90</span>
+            </article>
+            <article class="price-card fade-in delay-1">
+              <h3>Pancake Stack</h3>
+              <p>Three pancakes with maple syrup.</p>
+              <span>$7.20</span>
+            </article>
+            <article class="price-card fade-in delay-2">
+              <h3>Breakfast Wrap</h3>
+              <p>Egg, cheese, spinach, and chicken.</p>
+              <span>$7.80</span>
+            </article>
+          </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band">
+        <div class="container cta-content fade-in">
+          <h2>Ready to order?</h2>
+          <p>Visit us in person or reach out for catering and group bookings.</p>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="contact.html">Contact Us</a>
+            <a class="btn btn-secondary btn-light" href="gallery.html">View Gallery</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; <span id="year"></span> Sunrise Cafe. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" hidden>
+      &#8593;
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
