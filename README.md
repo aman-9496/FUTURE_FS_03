@@ -118,9 +118,9 @@ Then visit `http://localhost:8000`.
 
 ## Live Demo
 
-Deploy to GitHub Pages, Netlify, or Vercel and add your URL:
+**Live Demo:** [https://aman-9496.github.io/FUTURE_FS_03/](https://aman-9496.github.io/FUTURE_FS_03/)
 
-**Live Demo:** [https://your-live-demo-link.com](https://your-live-demo-link.com)
+Published with GitHub Pages from the `main` branch.
 
 ---
 
